@@ -13,9 +13,9 @@
     "babel-polyfill": "^6.26.0",
     "formik": "^0.11.11",
     "normalize.css": "^8.0.0",
-    "react": "^16.4.1",
+    "react": "^16.5.0",
     "react-ace": "^6.1.4",
-    "react-dom": "^16.4.1",
+    "react-dom": "^16.5.0",
     "react-modal": "^3.5.1",
     "rhythm-form-react": "git+ssh://git@dvcs.deloittedigital.com.au:22/rthm/rhythm-form-react.git#d3aa5a7c81632"
   },
